@@ -1,0 +1,25 @@
+name: macOS checks
+'on': [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Record host and SDK
+        run: |
+          uname -m
+          sw_vers
+          xcrun --show-sdk-version
+      - name: Test, build and verify both archives
+        run: bash Scripts/package.sh
+      - name: Reject malformed release archives
+        run: python3 Tests/PackageTests.py

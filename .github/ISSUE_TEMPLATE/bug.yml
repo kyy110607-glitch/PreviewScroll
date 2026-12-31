@@ -1,0 +1,39 @@
+name: Bug report · 问题反馈
+description: Report a reproducible problem · 报告可复现的问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use SECURITY.md for vulnerabilities. No private documents, personal paths or full logs. 安全问题请私下报告，勿附私人文稿、个人路径或完整日志。"
+  - type: input
+    id: versions
+    attributes:
+      label: PreviewScroll and macOS versions · 插件和系统版本
+      placeholder: 0.1.0-beta.6, macOS 27.3
+    validations:
+      required: true
+  - type: dropdown
+    id: processor
+    attributes:
+      label: Processor · 处理器
+      options: [Apple silicon, Intel, Other or unknown]
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Input device, layout, page count and multiplier · 输入设备、布局、页数和倍率
+      placeholder: Trackpad, Continuous Scroll, 73 pages, 6×
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 复现步骤
+      description: Include the setup status for permission problems. 权限问题请说明引导显示的状态。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results · 预期与实际效果
+    validations:
+      required: true

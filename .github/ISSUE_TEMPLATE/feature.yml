@@ -1,0 +1,17 @@
+name: Feature request · 功能建议
+description: Suggest an improvement to reading in Preview · 改进预览阅读体验
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Reading scenario and problem · 阅读场景及问题
+      description: Avoid attaching private documents. 请勿附私人文稿。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested behavior and alternatives · 期望效果和其他方案
+    validations:
+      required: true

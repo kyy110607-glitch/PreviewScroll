@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="40" viewBox="0 0 206 40" role="img" aria-label="下载与安装 Beta 6">
+  <rect width="206" height="40" rx="10" fill="#085872"/>
+  <path d="M21 10v13m-6-6 6 6 6-6M13 25v4h16v-4" stroke="#8cf6e2" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="41" y="25" fill="white" font-family="system-ui,sans-serif" font-weight="600" font-size="14">下载与安装</text>
+  <rect x="137" y="8" width="60" height="24" rx="6" fill="#d4f8f2"/>
+  <text x="167" y="25" text-anchor="middle" fill="#073f55" font-family="system-ui,sans-serif" font-weight="700" font-size="13">Beta 6</text>
+</svg>
